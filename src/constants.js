@@ -39,9 +39,10 @@ import agcLogo from './assets/company_logo/agc_logo.png';
 import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
 
 // Education Section Logo's
-import glaLogo from './assets/education_logo/Zeal_logo.png';
-import bsaLogo from './assets/education_logo/Zeal_logo.png';
+import glaLogo from './assets/education_logo/zeal_logo.png';
+import bsaLogo from './assets/education_logo/zeal_logo.png';
 import vpsLogo from './assets/education_logo/rayat_shikshan_sanstha_logo.png';
+
 
 // Project Section Logo's
 import githubdetLogo from './assets/work_logo/Carsev.png';
